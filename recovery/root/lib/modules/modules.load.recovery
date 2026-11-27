@@ -103,11 +103,11 @@ mt6577_auxadc.ko
 adapter_class.ko
 charger_class.ko
 mtk_charger_algorithm_class.ko
-sc8989x_charger.ko
 mtk_chg_type_det.ko
 mtk_pd_adapter.ko
 mtk_pd_charging.ko
 mtk_charger_framework.ko
+sc8989x_charger.ko
 mt6358_battery.ko
 mtk_battery_manager.ko
 lc_charger_sysfs.ko
@@ -148,6 +148,10 @@ load_track.ko
 sec.ko
 sec-rng.ko
 arm_dsu_pmu.ko
-mi_memory.ko
 perf_helper.ko
-xm_smart_chg.ko
+xiaomi_touch.ko
+lct_tp.ko
+ft8057p_spi.ko
+nt36528_spi.ko
+omnivision_tcm.ko
+icnl9916_spi.ko
